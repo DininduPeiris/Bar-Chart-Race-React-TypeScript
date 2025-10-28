@@ -1,0 +1,15 @@
+export const countryFlagUrls = {
+  Luxembourg: "https://www.worldometers.info//img/flags/small/tn_lu-flag.gif",
+  Iceland: "https://www.worldometers.info//img/flags/small/tn_ic-flag.gif",
+  Switzerland: "https://www.worldometers.info//img/flags/small/tn_sz-flag.gif",
+  USA: "https://www.worldometers.info//img/flags/small/tn_us-flag.gif",
+  Belgium: "https://www.worldometers.info//img/flags/small/tn_be-flag.gif",
+  Norway: "https://www.worldometers.info//img/flags/small/tn_no-flag.gif",
+  Austria: "https://www.worldometers.info//img/flags/small/tn_au-flag.gif",
+  Netherlands: "https://www.worldometers.info//img/flags/small/tn_nl-flag.gif",
+  Denmark: "https://www.worldometers.info//img/flags/small/tn_da-flag.gif",
+  Australia: "https://www.worldometers.info//img/flags/small/tn_as-flag.gif",
+  Germany: "https://www.worldometers.info//img/flags/small/tn_gm-flag.gif",
+  UK: "https://www.worldometers.info//img/flags/small/tn_uk-flag.gif",
+  Canada: "https://www.worldometers.info//img/flags/small/tn_ca-flag.gif",
+};
